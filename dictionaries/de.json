@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "about": "Über uns",
+    "pricelist": "Preisliste",
+    "contact": "Kontakt",
+    "call": "Jetzt anrufen"
+  },
+  "hero": {
+    "badge": "NOTDIENST 24/7",
+    "title": "Professionelle Klempnerarbeiten",
+    "titleHighlight": "Wenn Sie es brauchen",
+    "subtitle": "Schnelle Rohrreparaturen, Elektroinstallationen, Renovierungen und Reinigungsservices in Hamburg und Umgebung. Zertifizierte Techniker.",
+    "tags": ["Rohre", "Heizung", "Hochdruck", "Badinstallation"],
+    "ctaCall": "Jetzt anrufen",
+    "ctaQuote": "Kostenloses Angebot anfragen"
+  },
+  "services": {
+    "badge": "UNSERE LEISTUNGEN",
+    "title": "Was wir für Sie tun",
+    "subtitle": "Von der Entstopfung bis zur Kesselinstallation — wir lösen jedes Problem schnell und sauber.",
+    "learnMore": "Mehr erfahren"
+  },
+  "whyUs": {
+    "badge": "WARUM WIR",
+    "title": "Ihr zuverlässiger Partner",
+    "subtitle": "Seit Jahren vertrauen Privat- und Gewerbekunden auf unsere Expertise.",
+    "items": [
+      {
+        "title": "24/7 Notdienst",
+        "description": "Rund um die Uhr erreichbar — auch an Wochenenden und Feiertagen."
+      },
+      {
+        "title": "Qualifizierte Fachleute",
+        "description": "Hochausgebildete Techniker mit modernsten Geräten und Methoden."
+      },
+      {
+        "title": "Faire Preise",
+        "description": "Transparente Preisgestaltung, 25 % Rabatt ab der zweiten Stunde."
+      },
+      {
+        "title": "Qualitätsgarantie",
+        "description": "Keine Verzögerungen, keine halbfertigen Arbeiten — wir stehen für Ergebnisse."
+      }
+    ],
+    "stat1": "24/7",
+    "stat1Label": "Notdienst",
+    "stat2": "500+",
+    "stat2Label": "Zufriedene Kunden",
+    "stat3": "15+",
+    "stat3Label": "Jahre Erfahrung"
+  },
+  "testimonials": {
+    "badge": "KUNDENSTIMMEN",
+    "title": "Was unsere Kunden sagen",
+    "subtitle": "Echte Bewertungen von echten Kunden."
+  },
+  "footer": {
+    "description": "Professioneller Klempner- und Sanitärservice in Hamburg. Schnell, zuverlässig, rund um die Uhr.",
+    "quickLinks": "Schnelllinks",
+    "contact": "Kontakt",
+    "rights": "Alle Rechte vorbehalten.",
+    "address": "Robert-Bosch-Straße 14, 21629 Neu Wulmstorf"
+  },
+  "servicesPage": {
+    "badge": "ALLE LEISTUNGEN",
+    "title": "Unsere Leistungen im Überblick",
+    "subtitle": "Professionelle Klempner- und Sanitärdienstleistungen für Privat- und Gewerbekunden.",
+    "cta": "Jetzt Termin anfragen"
+  },
+  "about": {
+    "badge": "ÜBER UNS",
+    "title": "SchnellerKlempner UG",
+    "subtitle": "Ihr verlässlicher Partner für alle Sanitär- und Heizungsarbeiten in Hamburg und Umgebung.",
+    "story": "Wir sind ein spezialisiertes Unternehmen für Klempner- und Sanitärdienstleistungen. Unser Ziel ist es, zuverlässige, qualitativ hochwertige Rohrreparaturen und Wartungsdienstleistungen anzubieten — schnell und zu fairen Preisen.",
+    "mission": "Mission",
+    "missionText": "Wir liefern zuverlässige Qualitätsarbeit mit Schwerpunkt auf Kundenzufriedenheit und stehen als vertrauenswürdiger Partner für alle sanitären Anforderungen bereit.",
+    "values": "Unsere Werte",
+    "valuesItems": ["Zuverlässigkeit", "Transparenz", "Qualität", "Schnelligkeit", "Kundennähe"]
+  },
+  "pricelist": {
+    "badge": "PREISLISTE",
+    "title": "Transparente Preise",
+    "subtitle": "Keine versteckten Kosten. Faire Stundensätze, klare Konditionen.",
+    "note": "Alle Preise zzgl. MwSt. Mindestpreis: 1. Arbeitsstunde. Ab der 2. Stunde: 25 % Rabatt. Abrechnung in 30-Min.-Einheiten.",
+    "category": "Kategorie",
+    "service": "Leistung",
+    "price": "Preis",
+    "unit": "Einheit",
+    "note2": "Hinweis"
+  },
+  "contact": {
+    "badge": "KONTAKT",
+    "title": "Nehmen Sie Kontakt auf",
+    "subtitle": "Schreiben Sie uns oder rufen Sie direkt an — wir antworten schnell.",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "address": "Adresse",
+    "whatsapp": "WhatsApp",
+    "formName": "Ihr Name",
+    "formEmail": "Ihre E-Mail",
+    "formPhone": "Ihre Telefonnummer",
+    "formMessage": "Ihre Nachricht",
+    "formService": "Gewünschte Leistung",
+    "formSubmit": "Nachricht senden",
+    "formSuccess": "Vielen Dank! Wir melden uns bald.",
+    "reviewTitle": "Bewertung hinterlassen",
+    "reviewSubtitle": "Teilen Sie Ihre Erfahrung mit uns.",
+    "reviewName": "Ihr Name",
+    "reviewRole": "Ihr Beruf (optional)",
+    "reviewText": "Ihre Bewertung",
+    "reviewRating": "Bewertung",
+    "reviewSubmit": "Bewertung absenden",
+    "reviewSuccess": "Danke! Ihre Bewertung wird nach Prüfung veröffentlicht."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "pricelist": "Price List",
+    "contact": "Contact",
+    "call": "Call Now"
+  },
+  "hero": {
+    "badge": "EMERGENCY SERVICE 24/7",
+    "title": "Professional Plumbing Services",
+    "titleHighlight": "When You Need It",
+    "subtitle": "Fast pipe repairs, plumbing installation, heating & high-pressure cleaning in Hamburg and surrounding areas. Certified technicians.",
+    "tags": ["Pipes", "Heating", "High-Pressure", "Bathroom"],
+    "ctaCall": "Call Now",
+    "ctaQuote": "Request Free Quote"
+  },
+  "services": {
+    "badge": "OUR SERVICES",
+    "title": "What We Do For You",
+    "subtitle": "From drain unblocking to boiler installation — we solve every problem fast and clean.",
+    "learnMore": "Learn more"
+  },
+  "whyUs": {
+    "badge": "WHY US",
+    "title": "Your Reliable Partner",
+    "subtitle": "Private and commercial customers have trusted our expertise for years.",
+    "items": [
+      {
+        "title": "24/7 Emergency Service",
+        "description": "Reachable around the clock — even on weekends and public holidays."
+      },
+      {
+        "title": "Qualified Professionals",
+        "description": "Highly trained technicians using the latest equipment and methods."
+      },
+      {
+        "title": "Fair Pricing",
+        "description": "Transparent pricing structure, 25% discount from the second hour onward."
+      },
+      {
+        "title": "Quality Guarantee",
+        "description": "No delays, no incomplete work — we stand behind our results."
+      }
+    ],
+    "stat1": "24/7",
+    "stat1Label": "Emergency Service",
+    "stat2": "500+",
+    "stat2Label": "Happy Clients",
+    "stat3": "15+",
+    "stat3Label": "Years Experience"
+  },
+  "testimonials": {
+    "badge": "TESTIMONIALS",
+    "title": "What Our Clients Say",
+    "subtitle": "Real reviews from real customers."
+  },
+  "footer": {
+    "description": "Professional plumbing and sanitary services in Hamburg. Fast, reliable, around the clock.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "address": "Robert-Bosch-Straße 14, 21629 Neu Wulmstorf"
+  },
+  "servicesPage": {
+    "badge": "ALL SERVICES",
+    "title": "Our Services at a Glance",
+    "subtitle": "Professional plumbing and sanitary services for residential and commercial clients.",
+    "cta": "Request Appointment"
+  },
+  "about": {
+    "badge": "ABOUT US",
+    "title": "SchnellerKlempner UG",
+    "subtitle": "Your reliable partner for all plumbing and heating work in Hamburg and surrounding areas.",
+    "story": "We are a specialized company for plumbing and sanitary services. Our goal is to provide reliable, high-quality pipe repairs and maintenance services — quickly and at fair prices.",
+    "mission": "Mission",
+    "missionText": "We deliver reliable quality work with an emphasis on customer satisfaction and stand as a trusted partner for all sanitary requirements.",
+    "values": "Our Values",
+    "valuesItems": ["Reliability", "Transparency", "Quality", "Speed", "Customer Focus"]
+  },
+  "pricelist": {
+    "badge": "PRICE LIST",
+    "title": "Transparent Pricing",
+    "subtitle": "No hidden costs. Fair hourly rates, clear conditions.",
+    "note": "All prices excl. VAT. Minimum charge: 1st hour. From 2nd hour: 25% discount. Billed in 30-min intervals.",
+    "category": "Category",
+    "service": "Service",
+    "price": "Price",
+    "unit": "Unit",
+    "note2": "Note"
+  },
+  "contact": {
+    "badge": "CONTACT",
+    "title": "Get in Touch",
+    "subtitle": "Write to us or call directly — we respond quickly.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "whatsapp": "WhatsApp",
+    "formName": "Your Name",
+    "formEmail": "Your Email",
+    "formPhone": "Your Phone",
+    "formMessage": "Your Message",
+    "formService": "Service Required",
+    "formSubmit": "Send Message",
+    "formSuccess": "Thank you! We will get back to you soon.",
+    "reviewTitle": "Leave a Review",
+    "reviewSubtitle": "Share your experience with us.",
+    "reviewName": "Your Name",
+    "reviewRole": "Your Occupation (optional)",
+    "reviewText": "Your Review",
+    "reviewRating": "Rating",
+    "reviewSubmit": "Submit Review",
+    "reviewSuccess": "Thank you! Your review will be published after moderation."
+  }
+}
