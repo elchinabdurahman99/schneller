@@ -115,9 +115,14 @@ export default function Footer({ lang, dict }: FooterProps) {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-gray-500 text-sm">
-            © {new Date().getFullYear()} SchnellerKlempner UG. {dict.footer.rights}
-          </p>
+          <a
+            href="https://navalab.ee"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs text-gray-600 hover:text-gray-400 transition-colors"
+          >
+            Made with ❤️ by Navalab © 2026. All rights reserved.
+          </a>
           <div className="flex items-center gap-1">
             <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
             <span className="text-gray-500 text-xs">24/7 Notdienst aktiv</span>
